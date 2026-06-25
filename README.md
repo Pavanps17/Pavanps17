@@ -6,7 +6,7 @@
 * 🌱 I have learned **Full Stack Development** and continuously improving my skills.
 * 💼 Currently looking for **Fresher Software Developer / Full Stack Developer** opportunities.
 * 💡 Passionate about building scalable web applications and solving real-world problems.
-* 📫 Reach me at: **[your-email@example.com](mailto:your-email@example.com)**
+* 📫 Reach me at: pavanpavanps12345678@gmail.com
 * ⚡ Fun fact: I love coding and learning new technologies.
 
 ## 🛠️ Skills
@@ -58,7 +58,8 @@
 
 ## 🤝 Connect with Me
 
-* LinkedIn: https://www.linkedin.com/in/your-linkedin-profile
+* LinkedIn: www.linkedin.com/in/pavan-pavanps-81048135a
+
 * GitHub: https://github.com/Pavanps17
 
 ---
